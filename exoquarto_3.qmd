@@ -1,0 +1,22 @@
+---
+title: "Exercice"
+format: html
+---
+#Exercise A 
+Git
+
+#Exercise B
+GitHub
+git config --global user.name "nono2001geek"   # proper name or a pseudonym
+git config --global user.email "simonnoe@students.zhaw.ch" # your (student) mailadress 
+Git hub connection 
+once per compi
+install.packages("gitcreds")
+```{r}
+library(gitcreds)
+gitcreds_set()
+gitcreds_get()
+```
+create a repo on github repo
+once per project --> then pull and push (u can see the updates on github)
+#Exercise C 
